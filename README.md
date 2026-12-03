@@ -4,8 +4,9 @@ Reference docs and reusable agent skills, distilled from public sources (videos,
 
 ## Skills
 
-| Skill | What it does | Doc |
-|---|---|---|
+| Skill | Category | What it does | Doc |
+|---|---|---|---|
+| css-bevel-corners | web-design | Create diagonal CSS bevels with `corner-shape`, including 3D-style edges and angled cuts. | [bevel-corners](https://github.com/rzzo/merlin-stack/blob/master/docs/web-design/bevel-corners.md) |
 
 ## Docs
 
@@ -17,8 +18,8 @@ Categories: game-dev, web-design.
 
 ```bash
 git clone https://github.com/rzzo/merlin-stack
-cp -R merlin-stack/skills/* ~/.claude/skills/   # Claude Code
-cp -R merlin-stack/skills/* ~/.codex/skills/    # Codex
+cp -R merlin-stack/skills/*/* ~/.claude/skills/   # Claude Code
+cp -R merlin-stack/skills/*/* ~/.codex/skills/    # Codex
 ```
 
 ## Credit
