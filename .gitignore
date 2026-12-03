@@ -1,0 +1,13 @@
+tmp/
+downloads/
+transcripts/
+*.mp4
+*.mkv
+*.webm
+*.m4a
+*.mp3
+*.vtt
+*.srt
+.env
+.env.*
+.DS_Store
