@@ -1,4 +1,4 @@
-# agent-library
+# merlin-stack
 
 Reference docs and reusable agent skills, distilled from public sources (videos, blog posts, X posts).
 
