@@ -27,7 +27,7 @@
 | [Pixel art scaling: 3 mistakes, 1 fix](docs/game-dev/pixel-art/pixel-art-scaling.md) | [@ludo.ai](https://www.instagram.com/ludo.ai/reel/DexAyTcAGNy/) | 2026-12-03 |
 | [Code-made pixel art effects (pixelfx)](docs/game-dev/pixel-art/pixelfx-code-pixel-effects.md) | [@patch_gg](https://www.instagram.com/patch_gg/reel/DgTtfWuB5-a/), [@ekimakes](https://www.instagram.com/ekimakes/reel/DfSZuNNoIpN/), [patch-gg/pixelfx](https://github.com/patch-gg/pixelfx) | 2026-12-03 |
 | [Pixel art dioramas in three.js (Diorama playbook)](docs/game-dev/pixel-art/threejs-pixel-dioramas.md) | [@repo.creative](https://www.instagram.com/repo.creative/reel/DfEdYDOiIoq/) | 2026-12-03 |
-| [Sprite stacking: flat pixel slices that look 3D](docs/game-dev/pixel-art/sprite-stacking.md) | [@nazim.builds](https://www.instagram.com/nazim.builds/reel/Df-gXLZBDx1/) | 2026-12-03 |
+| [Sprite stacking: flat pixel slices that look 3D](docs/game-dev/pixel-art/sprite-stacking.md) | [@nazim.builds](https://www.instagram.com/nazim.builds/reel/Df-gXLZBDx1/), [@patch_gg](https://www.instagram.com/patch_gg/reel/DgOE-fJJ6Bp/) | 2026-12-03 |
 | [Interactive tall grass for top-down pixel art](docs/game-dev/pixel-art/interactive-tall-grass.md) | [@asynkimo](https://www.instagram.com/asynkimo/reel/DgI1-IttCbI/) | 2026-12-03 |
 | [Snow and ice on existing pixel art, by stage](docs/game-dev/pixel-art/seasonal-snow.md) | [@asynkimo](https://www.instagram.com/asynkimo/reel/DgXftYfIYy2/) | 2026-12-03 |
 

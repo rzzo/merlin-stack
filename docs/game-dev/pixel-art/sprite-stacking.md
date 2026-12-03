@@ -4,7 +4,8 @@
 - **Source:** [@nazim.builds](https://www.instagram.com/nazim.builds/)
 - **Author:** Nazim Rahman (@nazim.builds)
 - **Posted:** 2026-11-20
-- **Date added:** 2026-12-03
+- **Source 2:** [Instagram post](https://www.instagram.com/patch_gg/reel/DgOE-fJJ6Bp/) by [@patch_gg](https://www.instagram.com/patch_gg/): "Moon Stack" by @rehan, playable at [patch.gg/rehan/moon-stack](https://patch.gg/rehan/moon-stack)
+- **Date added:** 2026-12-03 (source 2 added 2026-12-03)
 
 ## Summary
 
@@ -19,9 +20,23 @@ Rotating the stack sells the 3D illusion. The author built 27 of them (mech, tor
 
 The video and caption show the concept and results only, with no code; the demos are shared by DM.
 
+## Details from the Moon Stack explainer (@patch_gg)
+
+The second source spells out the specifics, with no code or numbers beyond these:
+
+- Cut the model into thin horizontal slices "like a loaf of bread". Each slice is a flat drawing seen from above.
+- Draw the slices bottom to top, **each one 1 pixel higher than the last**. Larger gaps show every layer; 1 px reads as solid.
+- To turn the object, **rotate every slice by the same angle**.
+- A whole scene works the same way: the lander, the astronaut, the flag and the rover are all stacks. The ground plane turns with them, so the scene can face any angle.
+- The video also shows (but doesn't narrate) these details:
+  - objects are depth-sorted on the ground plane, so the rover passes behind the lander
+  - each object casts a flat dark drop shadow that turns with the scene
+  - shading is baked into the slice pixels, with no dynamic lighting
+  - the palette is limited
+
 ## Implementation notes
 
-note: none of this is in the post; it is the usual way to build the effect.
+note: unless it's marked as from the Moon Stack explainer above, none of this comes from the sources; it's the usual way to build the effect.
 
 - Keep the slices in one horizontal strip, all the same size, bottom slice first.
 - Each frame, draw slice `i` at `(x, y - i * spacing)`, rotated by the same angle around its own centre, bottom slice first so higher slices cover lower ones.
