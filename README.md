@@ -6,7 +6,21 @@ Reference docs and reusable agent skills, distilled from public sources (videos,
 
 | Skill | Category | What it does | Doc |
 |---|---|---|---|
-| css-bevel-corners | web-design | Create diagonal CSS bevels with `corner-shape`, including 3D-style edges and angled cuts. | [bevel-corners](https://github.com/rzzo/merlin-stack/blob/master/docs/web-design/css-effects/bevel-corners.md) |
+| illustrator-liquid-bridge | graphic-design/illustrator | Live liquid/morphing bridge between shapes: compound path plus two Offset Path effects. | [illustrator-liquid-bridge](https://github.com/rzzo/merlin-stack/blob/master/docs/graphic-design/illustrator/illustrator-liquid-bridge.md) |
+| illustrator-appearance-text-effects | graphic-design/illustrator | Editable gradient, extruded, or ellipse-badge type in the Appearance panel (no outlines). | [illustrator-appearance-text-effects](https://github.com/rzzo/merlin-stack/blob/master/docs/graphic-design/illustrator/illustrator-appearance-text-effects.md) |
+| illustrator-blend-along-path | graphic-design/illustrator | Blend colored shapes along a drawn curve (Replace Spine, specified steps). | [illustrator-blend-along-path](https://github.com/rzzo/merlin-stack/blob/master/docs/graphic-design/illustrator/illustrator-blend-along-path.md) |
+| illustrator-shape-builder-circle-logo | graphic-design/illustrator | Circular letterform badges from a line grid, two ellipses, and Shape Builder. | [illustrator-shape-builder-circle-logo](https://github.com/rzzo/merlin-stack/blob/master/docs/graphic-design/illustrator/illustrator-shape-builder-circle-logo.md) |
+| illustrator-halftone-effect | graphic-design/illustrator | Dotted halftone edge: Radial Blur, Rasterize, Color Halftone. | [illustrator-halftone-effect](https://github.com/rzzo/merlin-stack/blob/master/docs/graphic-design/illustrator/illustrator-halftone-effect.md) |
+| illustrator-grain-texture | graphic-design/illustrator | Recolorable stippled grain on a shape via an opacity mask and Grain. | [illustrator-grain-texture](https://github.com/rzzo/merlin-stack/blob/master/docs/graphic-design/illustrator/illustrator-grain-texture.md) |
+| photoshop-dual-lighting | graphic-design/photoshop | Split-color lighting: hide the red channel on a duplicate, mask, feather a gradient. | [photoshop-dual-lighting](https://github.com/rzzo/merlin-stack/blob/master/docs/graphic-design/photoshop/photoshop-dual-lighting.md) |
+| photoshop-grass-edge-text | graphic-design/photoshop | Grassy letter edges: stroke a work path with a jittered grass brush. | [photoshop-grass-edge-text](https://github.com/rzzo/merlin-stack/blob/master/docs/graphic-design/photoshop/photoshop-grass-edge-text.md) |
+| css-bevel-corners | web-design/css-effects | Create diagonal CSS bevels with `corner-shape`, including 3D-style edges and angled cuts. | [bevel-corners](https://github.com/rzzo/merlin-stack/blob/master/docs/web-design/css-effects/bevel-corners.md) |
+| table-row-actions | web-design/ui-patterns | Fit many table-row actions: icons, at most 3 primaries, overflow menu, tooltips. | [table-row-actions](https://github.com/rzzo/merlin-stack/blob/master/docs/web-design/ui-patterns/table-row-actions.md) |
+| ui-button-design | web-design/ui-patterns | Button padding 32/18 px and 16 pt type, plus a colored shadow formula. | [ui-button-design](https://github.com/rzzo/merlin-stack/blob/master/docs/web-design/ui-patterns/ui-button-design.md) |
+| soft-ui-shadows | web-design/ui-patterns | Neumorphic cards: matching fill, dark down-right shadow, white up-left highlight. | [soft-ui-shadows](https://github.com/rzzo/merlin-stack/blob/master/docs/web-design/ui-patterns/soft-ui-shadows.md) |
+| eight-point-grid-spacing | web-design/layout | 8-point spacing system, plus list keylines and 16 px row padding. | [eight-point-grid-spacing](https://github.com/rzzo/merlin-stack/blob/master/docs/web-design/layout/eight-point-grid-spacing.md) |
+| hsl-color-scheme | web-design/color | Build a palette from one color: HSL lightness steps of 10 and a fixed hue offset. | [hsl-color-scheme](https://github.com/rzzo/merlin-stack/blob/master/docs/web-design/color/hsl-color-scheme.md) |
+| ui-gradients | web-design/color | Natural UI gradients: analogous/mono mixes, expanded stops, light at the top, no body-text gradients. | [ui-gradients](https://github.com/rzzo/merlin-stack/blob/master/docs/web-design/color/ui-gradients.md) |
 | pixel-art-basics | game-dev/pixel-art | Pixel art fundamentals: 1:1 sources, whole-number nearest scaling, no mixels, palettes and dither instead of alpha, whole-pixel snapping. | [pixel-art-scaling](https://github.com/rzzo/merlin-stack/blob/master/docs/game-dev/pixel-art/pixel-art-scaling.md) |
 | pixel-particle-effects | game-dev/pixel-art | Code-made pixel VFX: pixel snapping, short palettes, dither fades, additive glow layer, render-look-refine loop (pixelfx). | [pixelfx-code-pixel-effects](https://github.com/rzzo/merlin-stack/blob/master/docs/game-dev/pixel-art/pixelfx-code-pixel-effects.md) |
 | sprite-stacking | game-dev/pixel-art | Fake 3D objects from stacked flat pixel slices. | [sprite-stacking](https://github.com/rzzo/merlin-stack/blob/master/docs/game-dev/pixel-art/sprite-stacking.md) |
@@ -15,6 +29,7 @@ Reference docs and reusable agent skills, distilled from public sources (videos,
 | wave-function-collapse | game-dev/procedural-generation | Tile maps from adjacency rules: lowest-options-first collapse, propagation, backtracking. | [wfc-caves-infinite-world](https://github.com/rzzo/merlin-stack/blob/master/docs/game-dev/procedural-generation/wfc-caves-infinite-world.md) |
 | cellular-automata-caves | game-dev/procedural-generation | Caves from 47% noise and a 4-neighbour smoothing rule run 5 times (GDScript). | [wfc-caves-infinite-world](https://github.com/rzzo/merlin-stack/blob/master/docs/game-dev/procedural-generation/wfc-caves-infinite-world.md) |
 | godot-infinite-chunk-world | game-dev/procedural-generation | Endless seeded 2D world in Godot: cut, ask, paint, forget chunks on a TileMapLayer. | [wfc-caves-infinite-world](https://github.com/rzzo/merlin-stack/blob/master/docs/game-dev/procedural-generation/wfc-caves-infinite-world.md) |
+| poisson-disk-sampling | game-dev/procedural-generation | Scatter points at least r apart (Bridson, 2007) for trees, rocks, loot, or spawns. | [poisson-disk-sampling](https://github.com/rzzo/merlin-stack/blob/master/docs/game-dev/procedural-generation/poisson-disk-sampling.md) |
 | platformer-jump-gravity | game-dev/game-feel | Less floaty jumps: heavier fall, early-release cut, apex hang (GDScript). | [platformer-gravity-tricks](https://github.com/rzzo/merlin-stack/blob/master/docs/game-dev/game-feel/platformer-gravity-tricks.md) |
 | billboard-card-trees | game-dev/3d-art | Stylized round trees from camera-facing leaf cards, an inner blob and a gradient. | [billboard-card-trees](https://github.com/rzzo/merlin-stack/blob/master/docs/game-dev/3d-art/billboard-card-trees.md) |
 | blender-low-poly-rocks | game-dev/3d-art | Low-poly rocks from a cube with knife cut-through, face fill, bevels and triangulate. | [blender-low-poly-rocks](https://github.com/rzzo/merlin-stack/blob/master/docs/game-dev/3d-art/blender-low-poly-rocks.md) |
@@ -23,9 +38,9 @@ Reference docs and reusable agent skills, distilled from public sources (videos,
 
 ## Docs
 
-Each doc in `docs/<category>/` (game-dev docs in `docs/game-dev/<topic>/`) covers one source or one closely related set, and links to the originals. [INDEX.md](INDEX.md) lists them all.
+Each doc in `docs/<category>/<topic>/` covers one source or one closely related set, and links to the originals. [INDEX.md](INDEX.md) lists them all.
 
-Categories: game-dev (topics: pixel-art, procedural-generation, game-feel, vfx, optimization, 3d-art), web-design.
+Categories: game-dev (topics: pixel-art, procedural-generation, game-feel, vfx, optimization, 3d-art), graphic-design (topics: illustrator, photoshop, branding, reference), web-design (topics: css-effects, ui-patterns, layout, color, typography, icons, ux-process).
 
 ## Install
 

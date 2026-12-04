@@ -11,3 +11,8 @@ transcripts/
 .env
 .env.*
 .DS_Store
+*.jpg
+*.jpeg
+*.png
+*.gif
+*.webp

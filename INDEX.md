@@ -36,6 +36,7 @@
 | Title | Source | Added |
 |---|---|---|
 | [Grid procedural generation: WFC, cellular automata caves, infinite chunked world (Godot)](docs/game-dev/procedural-generation/wfc-caves-infinite-world.md) | [@kordgamedev](https://www.instagram.com/kordgamedev/reel/Dfsw0GJkehp/), [@kordgamedev](https://www.instagram.com/kordgamedev/reel/DeiFsG6GH4f/), [@kordgamedev](https://www.instagram.com/kordgamedev/reel/DgLqV2tFCR0/) | 2026-12-03 |
+| [Poisson disk sampling (Bridson, 2007)](docs/game-dev/procedural-generation/poisson-disk-sampling.md) | [@kordgamedev](https://www.instagram.com/kordgamedev/reel/DgGgwgDDg7W/) | 2026-12-04 |
 
 ## game-dev / vfx
 
@@ -44,11 +45,85 @@
 | [Stylized VFX with a few Blender nodes](docs/game-dev/vfx/blender-stylized-vfx-nodes.md) | [@goodgood3d](https://www.instagram.com/goodgood3d/reel/DdevHBXtAE7/) | 2026-12-03 |
 | [Runtime render-target flipbook fire (Simon Trümpler)](docs/game-dev/vfx/runtime-flipbook-fire.md) | [@vfx_therapy](https://www.instagram.com/vfx_therapy/p/Df2oc8rElqf/), [original breakdown](https://artstation.com/artwork/2xyxzK) | 2026-12-03 |
 
-## web-design
+## graphic-design / branding
+
+| Title | Source | Added |
+|---|---|---|
+| [Brand identity vs visual identity](docs/graphic-design/branding/brand-vs-visual-identity.md) | [@made.by.james](https://www.instagram.com/made.by.james/reel/C-C4y6CshFP/) | 2026-12-04 |
+
+## graphic-design / illustrator
+
+| Title | Source | Added |
+|---|---|---|
+| [Liquid Bridge (morphing) effect in Illustrator](docs/graphic-design/illustrator/illustrator-liquid-bridge.md) | [@barnardco](https://www.instagram.com/barnardco/reel/DFesPBvgVYH/), [@hazem.malkawi1](https://www.instagram.com/hazem.malkawi1/reel/C291jLoIkEm/) | 2026-12-04 |
+| [Editable text effects in the Illustrator Appearance panel](docs/graphic-design/illustrator/illustrator-appearance-text-effects.md) | [@adam_theillustrator](https://www.instagram.com/adam_theillustrator/reel/DA02tRmxggu/), [@heyadamdesign](https://www.instagram.com/heyadamdesign/reel/DAiVLhig1Uc/) | 2026-12-04 |
+| [Blend shapes along a custom path in Illustrator](docs/graphic-design/illustrator/illustrator-blend-along-path.md) | [@ogzeet](https://www.instagram.com/logobo0k/reel/C8zFohcN90h/) (reposted by [@logobo0k](https://www.instagram.com/logobo0k/)) | 2026-12-04 |
+| [Circular text logos with Shape Builder](docs/graphic-design/illustrator/illustrator-shape-builder-circle-logo.md) | [@heyadamdesign](https://www.instagram.com/heyadamdesign/reel/C9UmhP-Ai36/) | 2026-12-04 |
+| [Halftone edge effect in Illustrator](docs/graphic-design/illustrator/illustrator-halftone-effect.md) | [@sami.a.creative](https://www.instagram.com/sami.a.creative/reel/C2msEKoMneR/) | 2026-12-04 |
+| [Grain texture on a shape in Illustrator](docs/graphic-design/illustrator/illustrator-grain-texture.md) | [@ollies_doodles](https://www.instagram.com/ollies_doodles/reel/C2fL6d1NEeS/) | 2026-12-04 |
+| [Illustrator shortcuts (2026)](docs/graphic-design/illustrator/illustrator-shortcuts.md) | [@benocds](https://www.instagram.com/benocds/reel/DXWp8t8jxNk/) | 2026-12-04 |
+| [A modular poster grid in Illustrator](docs/graphic-design/illustrator/illustrator-modular-grid.md) | [@_themarsman](https://www.instagram.com/_themarsman/reel/DVGvobbCHDs/) | 2026-12-04 |
+
+## graphic-design / photoshop
+
+| Title | Source | Added |
+|---|---|---|
+| [Dual lighting on a face in Photoshop](docs/graphic-design/photoshop/photoshop-dual-lighting.md) | [@kubpixel](https://www.instagram.com/kubpixel/reel/C7kcLtNIZ8l/) | 2026-12-04 |
+| [Grass-edge letter in Photoshop](docs/graphic-design/photoshop/photoshop-grass-edge-text.md) | [@recdopee](https://www.instagram.com/illustrator.blog_artist/p/C4YXDfCPcWX/) (reposted by [@illustrator.blog_artist](https://www.instagram.com/illustrator.blog_artist/)) | 2026-12-04 |
+
+## graphic-design / reference
+
+| Title | Source | Added |
+|---|---|---|
+| [US-standard social media image and video sizes](docs/graphic-design/reference/social-media-image-sizes.md) | [@gfx.om](https://www.instagram.com/gfx.om/p/DemoURvTUOD/) | 2026-12-04 |
+
+## web-design / color
+
+| Title | Source | Added |
+|---|---|---|
+| [An HSL color scheme for a website or app](docs/web-design/color/hsl-color-scheme.md) | [@hemisphereco](https://www.instagram.com/cocreate.careers/p/CE1GYDYBRqT/) (posted by [@cocreate.careers](https://www.instagram.com/cocreate.careers/)) | 2026-12-04 |
+| [Better gradients](docs/web-design/color/ui-gradients.md) | [@bydanromero](https://www.instagram.com/twineuidesign/p/B2mKnSJgYup/) (posted by [@twineuidesign](https://www.instagram.com/twineuidesign/)) | 2026-12-04 |
+| [Tips for picking a UI color palette](docs/web-design/color/color-palette-tips.md) | [@design_pilot](https://www.instagram.com/design_pilot/p/Bypsv9eg5pD/) | 2026-12-04 |
+
+## web-design / css-effects
 
 | Title | Source | Added |
 |---|---|---|
 | [Creating Beveled Corners with “corner-shape”](docs/web-design/css-effects/bevel-corners.md) | https://www.joshwcomeau.com/css/bevel-corners/ | 2026-12-02 |
+
+## web-design / icons
+
+| Title | Source | Added |
+|---|---|---|
+| [Icon libraries, and a dated SF Symbols note](docs/web-design/icons/icon-libraries.md) | [@memorisely](https://www.instagram.com/memorisely/reel/Df18PLqOcHS/), [@design_pilot](https://www.instagram.com/design_pilot/p/BzDZvieARd5/) | 2026-12-04 |
+
+## web-design / layout
+
+| Title | Source | Added |
+|---|---|---|
+| [8-point grid spacing, and lists on that grid](docs/web-design/layout/eight-point-grid-spacing.md) | [@zanderwhitehurst](https://www.instagram.com/uibucket/p/B1L_rpjAVYu/), [@zanderwhitehurst](https://www.instagram.com/uibucket/p/BznbzEaFly_/) (posted by [@uibucket](https://www.instagram.com/uibucket/)) | 2026-12-04 |
+| [UI grid systems](docs/web-design/layout/ui-grid-systems.md) | [@uxgiotto](https://www.instagram.com/twineuidesign/p/B5hq31Mgi54/), [@a99studio](https://www.instagram.com/twineuidesign/p/B1_fQMaA2uQ/), [@lubosvolkov](https://www.instagram.com/maven.logix/p/B5IjwFDgoeT/) | 2026-12-04 |
+| [13 steps toward a responsive website](docs/web-design/layout/responsive-website-tips.md) | [@boubtilde](https://www.instagram.com/bazen.agency/p/BzSsmoQi5Ta/), [part 2](https://www.instagram.com/bazen.agency/p/BzQbyQri67p/), [part 3](https://www.instagram.com/bazen.agency/p/BzN37VuC8hy/) (posted by [@bazen.agency](https://www.instagram.com/bazen.agency/)) | 2026-12-04 |
+
+## web-design / typography
+
+| Title | Source | Added |
+|---|---|---|
+| [Eight typography terms (two slides missing)](docs/web-design/typography/typography-terms.md) | [@zanderwhitehurst](https://www.instagram.com/twineuidesign/p/B1Y3OwRA0rr/) (posted by [@twineuidesign](https://www.instagram.com/twineuidesign/)) | 2026-12-04 |
+
+## web-design / ui-patterns
+
+| Title | Source | Added |
+|---|---|---|
+| [Fitting many actions into a table row](docs/web-design/ui-patterns/table-row-actions.md) | [@ux_movement](https://www.instagram.com/ux_movement/reel/DggE2EKtjI0/) | 2026-12-04 |
+| [Button size and shadow](docs/web-design/ui-patterns/ui-button-design.md) | [@konstantinzhuck](https://www.instagram.com/twineuidesign/p/B5d6i_sgP_L/), [@konstantinzhuck](https://www.instagram.com/uxbrainy/p/BzvdO9tA7lm/) (complete shadow set; a partial copy is at [BylDzerAz1a](https://www.instagram.com/hellotegra/p/BylDzerAz1a/)) | 2026-12-04 |
+| [Soft UI (neumorphic) shadows](docs/web-design/ui-patterns/soft-ui-shadows.md) | [@alexunderhess.design](https://www.instagram.com/uibucket/p/B4uXgLoABAh/) (posted by [@uibucket](https://www.instagram.com/uibucket/)) | 2026-12-04 |
+
+## web-design / ux-process
+
+| Title | Source | Added |
+|---|---|---|
+| [Starting a UX project: questions, personas, and a design sprint](docs/web-design/ux-process/ux-project-kickoff.md) | [@uxgoodies](https://www.instagram.com/uxgoodies/p/BxSCPkbhTau/), [@bazen.agency](https://www.instagram.com/bazen.agency/p/BynAh5giTK8/) × [@ui_gradient](https://www.instagram.com/ui_gradient/) (Lene Nielsen method), [@_ayushjangra_](https://www.instagram.com/hellotegra/p/BzQZ5CJAgUT/) | 2026-12-04 |
 
 ## Indexed only (showcase, no doc)
 
@@ -62,3 +137,35 @@
 | [@evolving.ai](https://www.instagram.com/evolving.ai/p/DfXlI-1AEUh/) | Repost of an AI-agent workflow for a 3D browser game built in 24 hours; tool overview, no reusable game technique. | 2026-12-03 |
 | [@tudormorari.ai](https://www.instagram.com/tudormorari.ai/reel/DfKVnUKIR6d/) | AI animation video workflow; not game dev. | 2026-12-03 |
 | [@aiboy.ai](https://www.instagram.com/aiboy.ai/reel/De9tpl3yakv/) | Browser city builder showcase; no technique. | 2026-12-03 |
+| [@gilsartzone](https://www.instagram.com/gilsartzone/reel/DfdshuKRYDE/) | Voronoi Studio, a free pattern-design app (loads at [gil336699.github.io/voronoi-studio](https://gil336699.github.io/voronoi-studio/)); tool showcase, not a technique. | 2026-12-04 |
+| [@code.xr](https://www.instagram.com/code.xr/reel/DfUifHOTTjE/) | “Glassy Navigation Tabs V5” UI showcase; no code. | 2026-12-04 |
+| [@flm_freelancing](https://www.instagram.com/flm_freelancing/p/DeUMdGvgb9l/) | “Best Graphic Design Trends in 2026” moodboards and a follow prompt; no how-to. | 2026-12-04 |
+| [@joshwcorbett](https://www.instagram.com/uibucket/p/B0QxqDDgVNn/) (posted by [@uibucket](https://www.instagram.com/uibucket/)) | Beginner UI vs UX definitions plus inspiration links and a tool list; too thin for a doc. | 2026-12-04 |
+| [@xdpodcast](https://www.instagram.com/uibucket/p/BzawIjWgTYP/) (posted by [@uibucket](https://www.instagram.com/uibucket/)) | UI, UX, XD, IA, IxD, CX, SD glossary; no procedure. | 2026-12-04 |
+| [@githubsignals](https://www.instagram.com/githubsignals/reel/Df11fsBFPzz/) | Inkline Town, an ink-drawn city-builder showcase; no how-to. | 2026-12-04 |
+| [@miramakesai](https://www.instagram.com/miramakesai/p/DfzXe-5CLlg/) | “One prompt” GPT Image 2.5 digital postcard promo; the guide is gated behind a comment. | 2026-12-04 |
+| [@felvrabr](https://www.instagram.com/felvrabr/reel/Dfui4V5BMbz/) | UI/UX studio promo asking for quote requests; no technique. | 2026-12-04 |
+| [@githubprojects](https://www.instagram.com/githubprojects/p/DfrCouqvtUY/) | Promo for a self-hosted AI CRM (osp.fyi/crm); not a design technique. | 2026-12-04 |
+| [@gogreen_ai](https://www.instagram.com/gogreen_ai/reel/DfkNqZgySi-/) | Three.js “another dimension” visual showcase; no code. | 2026-12-04 |
+| [@urieltrepman](https://www.instagram.com/urieltrepman/reel/DfieNbsO1u4/) | Project Graveyard ep. 10: a miniature movie theater (DIY), not design how-to. | 2026-12-04 |
+| [@sebastianhardy_](https://www.instagram.com/sebastianhardy_/p/Dcv9HtHDLDZ/) | Promo for selling seven free repos; the pitch is gated behind a comment. | 2026-12-04 |
+| [@digitalowo](https://www.instagram.com/digitalowo/reel/DWD9GUIjBnd/) | Logo typeface-choice inspiration; no technique. | 2026-12-04 |
+| [@designerachit](https://www.instagram.com/designerachit/p/DXqTezLCUf3/) | Color-pair inspiration (“these colors just got married”); no palette method. | 2026-12-04 |
+| [@ui.martin](https://www.instagram.com/ui.martin/reel/C4c2dVitaa3/) | Pointer to a UX/UI learning site by @jim.ux; a link, not a technique. | 2026-12-04 |
+| [@barnardco](https://www.instagram.com/barnardco/reel/C3g7ax1vqTS/) | “Making logos is easy. Designing them is hard.” discussion prompt; no steps. | 2026-12-04 |
+| [@ui.martin](https://www.instagram.com/ui.martin/reel/CtYt6LtAGa7/) | List of inspiration sites for when a designer is short on ideas. | 2026-12-04 |
+| [@ui.ankur](https://www.instagram.com/uxbrainy/p/CsYOlp6uz93/) (posted by [@uxbrainy](https://www.instagram.com/uxbrainy/)) | “Stop using Dribbble & Behance” inspiration-source post; opinion, not a procedure. | 2026-12-04 |
+| [@ui.martin](https://www.instagram.com/ui.martin/p/Ck28HfyIQ6g/) | Designer-portfolio website promo. | 2026-12-04 |
+| [@_therahulyadav_](https://www.instagram.com/logobucket/p/Cj4CgJ0PnDc/) (posted by [@logobucket](https://www.instagram.com/logobucket/)) | Design tools collection; a list, not a technique. | 2026-12-04 |
+| [@i.designguru](https://www.instagram.com/logobucket/p/CVJuuhLPmr4/) (posted by [@logobucket](https://www.instagram.com/logobucket/)) | “Top 7 YouTube channels to learn graphic design”; a list. | 2026-12-04 |
+| [@logobucket](https://www.instagram.com/logobucket/p/CDipJJJpqLk/) | “8 free fonts for minimalist design”; a font list. | 2026-12-04 |
+| [@dope.motions](https://www.instagram.com/twineuidesign/p/CA-ArC9glAB/) (posted by [@twineuidesign](https://www.instagram.com/twineuidesign/)) | Motion-design inspiration; caption has no how-to. | 2026-12-04 |
+| [@abhinavagr180](https://www.instagram.com/twineuidesign/p/CAAqVEBgJte/) (posted by [@twineuidesign](https://www.instagram.com/twineuidesign/)) | Tools and resources for UX designers; a list. | 2026-12-04 |
+| [@twineuidesign](https://www.instagram.com/twineuidesign/p/B3O4oDjAifv/) | Landing-page concept by Oxygenna; inspiration only. | 2026-12-04 |
+| [@uxlinks](https://www.instagram.com/twineuidesign/p/B21J3JPgWo-/) (posted by [@twineuidesign](https://www.instagram.com/twineuidesign/)) | Part 2 of “How to become a UX designer in 1 year”; career path, not a design technique. | 2026-12-04 |
+| [@uxvisual](https://www.instagram.com/uxvisual/p/B2T-XwOgts_/) | UI showcase; design credited to Cleveroad on Dribbble. | 2026-12-04 |
+| [@promptbaz_com](https://www.instagram.com/promptbaz_com/p/B0-vvuBgNPd/) | Hashtag promo to get featured on @graphicroozane. | 2026-12-04 |
+| [@uxgoodies](https://www.instagram.com/uxgoodies/p/B08KNZYgKoB/) | Color-palette inspiration (“what’s your favourite type of palette?”); no method. | 2026-12-04 |
+| [@uxgoodies](https://www.instagram.com/uxgoodies/p/B0x749Pgrs0/) | Favourite UX blogs list. | 2026-12-04 |
+| [@bazen.agency](https://www.instagram.com/hellotegra/p/Bzp8GKQgbVu/) (posted by [@hellotegra](https://www.instagram.com/hellotegra/)) | Teaser for UI and psychology principles; no steps in the caption. | 2026-12-04 |
+| [@_ayushjangra_](https://www.instagram.com/uibucket/p/BxH732hhEQ8/) (posted by [@uibucket](https://www.instagram.com/uibucket/)) | “How to get your first client”; career tips, not design how-to. | 2026-12-04 |
