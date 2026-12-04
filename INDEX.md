@@ -48,7 +48,7 @@
 
 | Title | Source | Added |
 |---|---|---|
-| [Creating Beveled Corners with “corner-shape”](docs/web-design/bevel-corners.md) | https://www.joshwcomeau.com/css/bevel-corners/ | 2026-12-02 |
+| [Creating Beveled Corners with “corner-shape”](docs/web-design/css-effects/bevel-corners.md) | https://www.joshwcomeau.com/css/bevel-corners/ | 2026-12-02 |
 
 ## Indexed only (showcase, no doc)
 

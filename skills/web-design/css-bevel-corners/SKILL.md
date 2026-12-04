@@ -7,7 +7,7 @@ description: Use when adding beveled or chamfered CSS corners, a retro or sci-fi
 
 Create diagonal (chamfered) corners with `corner-shape: bevel`. Unlike `clip-path`, this reshapes the element's border box, so `border`, `outline`, and `box-shadow` follow the cut.
 
-Walkthrough and more samples: https://github.com/rzzo/merlin-stack/blob/master/docs/web-design/bevel-corners.md
+Walkthrough and more samples: https://github.com/rzzo/merlin-stack/blob/master/docs/web-design/css-effects/bevel-corners.md
 
 ## Support
 

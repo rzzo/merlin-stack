@@ -6,7 +6,7 @@ Reference docs and reusable agent skills, distilled from public sources (videos,
 
 | Skill | Category | What it does | Doc |
 |---|---|---|---|
-| css-bevel-corners | web-design | Create diagonal CSS bevels with `corner-shape`, including 3D-style edges and angled cuts. | [bevel-corners](https://github.com/rzzo/merlin-stack/blob/master/docs/web-design/bevel-corners.md) |
+| css-bevel-corners | web-design | Create diagonal CSS bevels with `corner-shape`, including 3D-style edges and angled cuts. | [bevel-corners](https://github.com/rzzo/merlin-stack/blob/master/docs/web-design/css-effects/bevel-corners.md) |
 | pixel-art-basics | game-dev/pixel-art | Pixel art fundamentals: 1:1 sources, whole-number nearest scaling, no mixels, palettes and dither instead of alpha, whole-pixel snapping. | [pixel-art-scaling](https://github.com/rzzo/merlin-stack/blob/master/docs/game-dev/pixel-art/pixel-art-scaling.md) |
 | pixel-particle-effects | game-dev/pixel-art | Code-made pixel VFX: pixel snapping, short palettes, dither fades, additive glow layer, render-look-refine loop (pixelfx). | [pixelfx-code-pixel-effects](https://github.com/rzzo/merlin-stack/blob/master/docs/game-dev/pixel-art/pixelfx-code-pixel-effects.md) |
 | sprite-stacking | game-dev/pixel-art | Fake 3D objects from stacked flat pixel slices. | [sprite-stacking](https://github.com/rzzo/merlin-stack/blob/master/docs/game-dev/pixel-art/sprite-stacking.md) |
