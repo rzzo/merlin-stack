@@ -60,4 +60,5 @@ window.__dioramaReady = true;
 
 - [Pixel art scaling: 3 mistakes, 1 fix](pixel-art-scaling.md)
 - [Sprite stacking](sprite-stacking.md)
+- [Papercraft pop-up dioramas in three.js](../3d-art/papercraft-diorama-threejs.md) (a different look: printed cardstock, hinges, tilt-shift)
 - Skill: `pixel-art-basics`

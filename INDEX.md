@@ -6,6 +6,7 @@
 |---|---|---|
 | [Stylized trees from billboard leaf cards](docs/game-dev/3d-art/billboard-card-trees.md) | [@daddudev](https://www.instagram.com/daddudev/reel/DegifnjthAL/) | 2026-12-03 |
 | [Low-poly rocks in Blender](docs/game-dev/3d-art/blender-low-poly-rocks.md) | [@renderhub3d](https://www.instagram.com/renderhub3d/reel/DePjrYVgZT8/) | 2026-12-03 |
+| [Papercraft pop-up dioramas in three.js](docs/game-dev/3d-art/papercraft-diorama-threejs.md) | [xikhar/papercraft](https://github.com/xikhar/papercraft) | 2026-12-04 |
 
 ## game-dev / game-feel
 
