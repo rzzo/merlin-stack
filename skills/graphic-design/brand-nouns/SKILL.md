@@ -1,6 +1,6 @@
 ---
 name: brand-nouns
-description: Use for Allan Peters-inspired brand noun exercises, original logo sketches, monochrome symbol presentations, evaluating logo finalists and developing shortlisted marks into brand identities. Skip routine placement or export of an existing logo.
+description: Use when designing a new logo or brand mark, including Allan Peters-inspired brand noun exercises, original logo sketches, monochrome symbol presentations, evaluating logo finalists and developing shortlisted marks into brand identities. Skip routine placement or export of an existing logo.
 ---
 
 # Brand nouns
@@ -55,9 +55,9 @@ When the client has chosen finalists and wants the next round, give each of the 
 - **Color.** First compare the competitors' palettes side by side. Test a hue tied to the story and another that stands apart in that field. Try a saturated accent with warm or cool neutrals. Check the combinations on light and dark surfaces and retain a one-ink version.
 - **Extensions.** Carry a specific curve, interval or turn into a pattern and a functional icon. Hide the logo and see which visual feature still connects the pieces. Explain what to keep consistent if this direction wins.
 
-## Studio defaults for a full concept round
+## Default delivery for a full concept round
 
-Peters describes broad sketching, a monochrome presentation of 15 and a client shortlist of three. The following delivery format is our studio convention. Adapt it to the brief.
+Peters describes broad sketching, a monochrome presentation of 15 and a client shortlist of three. The following is a default delivery format, not from the book. Adapt it to the brief.
 
 - Keep a contact sheet of at least 50 actual rough drawings with IDs. Map the 15 selected marks back to their roughs. Favor distinct ideas over minor variations.
 - Supply 15 standalone editable SVGs and an offline numbered comparison sheet. Use real paths or shapes, a viewBox and transparent counters. Check each file in isolation. Show actual 16 and 32 px proofs alongside larger examples and reversed versions. Record any detail that fails.
