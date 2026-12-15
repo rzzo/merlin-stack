@@ -51,6 +51,7 @@
 | Title | Source | Added |
 |---|---|---|
 | [Brand identity vs visual identity](docs/graphic-design/branding/brand-vs-visual-identity.md) | [@made.by.james](https://www.instagram.com/made.by.james/reel/C-C4y6CshFP/) | 2026-12-04 |
+| [Brand nouns logo workflow (skill)](skills/graphic-design/brand-nouns/SKILL.md) | Original skill, adapted from Allan Peters, *Logos That Last* | 2026-12-15 |
 
 ## graphic-design / illustrator
 
