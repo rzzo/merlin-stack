@@ -126,6 +126,7 @@
 | Title | Source | Added |
 |---|---|---|
 | [Starting a UX project: questions, personas, and a design sprint](docs/web-design/ux-process/ux-project-kickoff.md) | [@uxgoodies](https://www.instagram.com/uxgoodies/p/BxSCPkbhTau/), [@bazen.agency](https://www.instagram.com/bazen.agency/p/BynAh5giTK8/) × [@ui_gradient](https://www.instagram.com/ui_gradient/) (Lene Nielsen method), [@_ayushjangra_](https://www.instagram.com/hellotegra/p/BzQZ5CJAgUT/) | 2026-12-04 |
+| [Taste Skill 2.6: frontend art direction, style selector, browser check, and plain-language copy](docs/web-design/ux-process/taste-skill-2-6.md) | [Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill), [X post](https://x.com/LexnLin/status/2133691072274391499) | 2026-12-18 |
 
 ## Indexed only (showcase, no doc)
 
