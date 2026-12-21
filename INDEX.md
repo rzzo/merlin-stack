@@ -120,6 +120,7 @@
 | [Fitting many actions into a table row](docs/web-design/ui-patterns/table-row-actions.md) | [@ux_movement](https://www.instagram.com/ux_movement/reel/DggE2EKtjI0/) | 2026-12-04 |
 | [Button size and shadow](docs/web-design/ui-patterns/ui-button-design.md) | [@konstantinzhuck](https://www.instagram.com/twineuidesign/p/B5d6i_sgP_L/), [@konstantinzhuck](https://www.instagram.com/uxbrainy/p/BzvdO9tA7lm/) (complete shadow set; a partial copy is at [BylDzerAz1a](https://www.instagram.com/hellotegra/p/BylDzerAz1a/)) | 2026-12-04 |
 | [Soft UI (neumorphic) shadows](docs/web-design/ui-patterns/soft-ui-shadows.md) | [@alexunderhess.design](https://www.instagram.com/uibucket/p/B4uXgLoABAh/) (posted by [@uibucket](https://www.instagram.com/uibucket/)) | 2026-12-04 |
+| [Date craft: date and time input that understands people](docs/web-design/ui-patterns/date-craft.md) | [itsbatu.com/skills/date-craft](https://www.itsbatu.com/skills/date-craft/), [batuhankarasakal/Skills](https://github.com/batuhankarasakal/Skills/tree/main/skills/date-craft) | 2026-12-20 |
 
 ## web-design / ux-process
 
