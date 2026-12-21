@@ -7,6 +7,8 @@
 | [Stylized trees from billboard leaf cards](docs/game-dev/3d-art/billboard-card-trees.md) | [@daddudev](https://www.instagram.com/daddudev/reel/DegifnjthAL/) | 2026-12-03 |
 | [Low-poly rocks in Blender](docs/game-dev/3d-art/blender-low-poly-rocks.md) | [@renderhub3d](https://www.instagram.com/renderhub3d/reel/DePjrYVgZT8/) | 2026-12-03 |
 | [Papercraft pop-up dioramas in three.js](docs/game-dev/3d-art/papercraft-diorama-threejs.md) | [xikhar/papercraft](https://github.com/xikhar/papercraft) | 2026-12-04 |
+| [Seekable cinematic timelines for browser 3D](docs/game-dev/3d-art/seekable-3d-timelines.md) | [@thelazyluigi](https://x.com/thelazyluigi/status/2134055333589131749), [campfire](https://github.com/LazyLuigi/campfire), [BaroviAstra](https://github.com/LazyLuigi/BaroviAstra), [Rubcraft](https://github.com/LazyLuigi/Rubcraft) | 2026-12-20 |
+| [AI design-brief prompt and reference-repo workflow for browser 3D worlds](docs/game-dev/3d-art/ai-3d-world-brief.md) | [@thelazyluigi](https://x.com/thelazyluigi/status/2132220621794718096), [Rubcraft](https://github.com/LazyLuigi/Rubcraft), [BaroviAstra](https://github.com/LazyLuigi/BaroviAstra) | 2026-12-20 |
 
 ## game-dev / game-feel
 
@@ -20,6 +22,9 @@
 |---|---|---|
 | [Frustum vs occlusion culling in Unity](docs/game-dev/optimization/unity-frustum-occlusion-culling.md) | [@anima_proxima](https://www.instagram.com/anima_proxima/reel/DgFdvvmh2QE/) | 2026-12-03 |
 | [Three stylized optimisation tricks (Unreal)](docs/game-dev/optimization/stylized-optimization-tricks.md) | [@beakman.studios](https://www.instagram.com/beakman.studios/reel/DezJsUWuQqo/) | 2026-12-03 |
+| [Depth-aware upscaling for low-res effects](docs/game-dev/optimization/depth-aware-upscaling.md) | [@thelazyluigi](https://x.com/thelazyluigi/status/2134437413783240800), [BaroviAstra](https://github.com/LazyLuigi/BaroviAstra) | 2026-12-20 |
+| [Mixed-resolution RenderingDevice pipeline and GPU-driven LOD / depth impostors in Godot](docs/game-dev/optimization/godot-mixed-res-gpu-lod.md) | [@thelazyluigi](https://x.com/thelazyluigi/status/2134437379163201818) | 2026-12-20 |
+| [LazyLuigi rendering tricks (BLACK SAND, BaroviAstra, Rubcraft)](docs/game-dev/optimization/lazyluigi-rendering-tricks.md) | [@thelazyluigi](https://x.com/thelazyluigi/status/2134437437934010796), [BaroviAstra](https://github.com/LazyLuigi/BaroviAstra), [Rubcraft](https://github.com/LazyLuigi/Rubcraft) | 2026-12-20 |
 
 ## game-dev / pixel-art
 
@@ -45,6 +50,8 @@
 |---|---|---|
 | [Stylized VFX with a few Blender nodes](docs/game-dev/vfx/blender-stylized-vfx-nodes.md) | [@goodgood3d](https://www.instagram.com/goodgood3d/reel/DdevHBXtAE7/) | 2026-12-03 |
 | [Runtime render-target flipbook fire (Simon Trümpler)](docs/game-dev/vfx/runtime-flipbook-fire.md) | [@vfx_therapy](https://www.instagram.com/vfx_therapy/p/Df2oc8rElqf/), [original breakdown](https://artstation.com/artwork/2xyxzK) | 2026-12-03 |
+| [Terrain-hugging volumetric fog and 8-sample light shafts](docs/game-dev/vfx/volumetric-fog-light-shafts.md) | [@thelazyluigi](https://x.com/thelazyluigi/status/2134437410213884376), [BaroviAstra](https://github.com/LazyLuigi/BaroviAstra) | 2026-12-20 |
+| [Baked 2D flow-sim fire atlas with flow-advected frame interpolation](docs/game-dev/vfx/baked-flow-fire-atlas.md) | [@thelazyluigi](https://x.com/thelazyluigi/status/2134055333589131749), [campfire](https://github.com/LazyLuigi/campfire) | 2026-12-20 |
 
 ## graphic-design / branding
 
