@@ -53,6 +53,12 @@
 | [Terrain-hugging volumetric fog and 8-sample light shafts](docs/game-dev/vfx/volumetric-fog-light-shafts.md) | [@thelazyluigi](https://x.com/thelazyluigi/status/2134437410213884376), [BaroviAstra](https://github.com/LazyLuigi/BaroviAstra) | 2026-12-20 |
 | [Baked 2D flow-sim fire atlas with flow-advected frame interpolation](docs/game-dev/vfx/baked-flow-fire-atlas.md) | [@thelazyluigi](https://x.com/thelazyluigi/status/2134055333589131749), [campfire](https://github.com/LazyLuigi/campfire) | 2026-12-20 |
 
+## creative-coding / code2video
+
+| Title | Source | Added |
+|---|---|---|
+| [nano-code2video: lean, deterministic code for procedural videos](docs/creative-coding/code2video/nano-code2video.md) | [NVlabs/nanolize nano-code2video](https://github.com/NVlabs/nanolize/tree/main/nano-skill/nano-code2video), [code2video-nano benchmarks](https://github.com/nanolize/code2video-nano), [showcase page](https://nanolize.github.io/nanolize-code2video-page/), [Relay Station film](https://github.com/NVlabs/nanolize/tree/code2video-relay-station) | 2026-12-23 |
+
 ## graphic-design / branding
 
 | Title | Source | Added |
