@@ -1,0 +1,142 @@
+Genealogy Research — Unified Agent Skill
+Licensed under the Apache License, Version 2.0 (see LICENSE).
+
+This unified skill synthesizes protocols, reference guides, presentation patterns,
+and standard-library Python utilities from the following four public sources. All
+required upstream copyright, license, and attribution notices are preserved below.
+
+================================================================================
+1. Genealogy Agent Skills (ItIsCuthNotCup/genealogy-agent-skills)
+================================================================================
+Source: https://github.com/ItIsCuthNotCup/genealogy-agent-skills (commit 45d0ff8)
+License: Apache License, Version 2.0
+
+Copyright 2026 Jacob Cuthbertson (@ItsCuthulhu / https://github.com/ItIsCuthNotCup)
+
+This product includes software and agent skills developed by
+Jacob Cuthbertson (@ItsCuthulhu, https://x.com/ItsCuthulhu).
+
+Licensed under the Apache License, Version 2.0 (the "License").
+In accordance with Section 4(d) of the Apache License, Version 2.0, any
+redistribution or derivative work of this software or these skills MUST retain
+and display this attribution notice.
+
+Modifications made for this unified skill (Apache-2.0 Section 4(b)):
+- Distilled the four general skills (genealogy-gps-research, open-archives-and-books,
+  surname-reverse-engineering, us-vital-census-bridge) into an agent-agnostic SKILL.md
+  and references/open-archives-and-playbooks.md; excluded region-specific Italian and
+  Ulster-Scots skills.
+- Vendored scripts/surname_variants.py, scripts/us_vital_census_cli.py, and
+  scripts/open_archives_cli.py with Apache-2.0 header notices and corrected upstream
+  README CLI flag documentation (variants, scots-ulster, census1950, --surname).
+
+================================================================================
+2. Genealogy Research Skill (wiltodelta/genealogy-research-skill)
+================================================================================
+Source: https://github.com/wiltodelta/genealogy-research-skill
+Commit: 71031799e4f2d1f328909327b9b2cbb97452aa26
+License: MIT License
+
+MIT License
+
+Copyright (c) 2026 wiltodelta and genealogy-research-skill contributors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+Third-Party Attribution (anti-trap verification rules adapted via wiltodelta):
+Source: https://github.com/DenisSergeevitch/ex-ussr-kinship-research
+License: MIT License
+Copyright (c) 2026 Denis Shiryaev
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+Modifications made for this unified skill:
+- Distilled GEDCOM 5.5.1 validation, independence-group rules, rejected-match
+  registry, negative-search role-coverage/control-query checks, media manifests,
+  and living-person privacy isolation into references/gedcom-and-privacy.md.
+- Trimmed scripts/gedcom_tool.py and scripts/build_atlas.py to standalone Python
+  standard-library-only CLIs (inlined stdlib helpers, removed Pillow and photo-
+  restoration features, set default living-person cutoff to 110 years, excluded
+  gwar.py, CA certificates, frontier_crawler.py, restore_photos.py, maintain.sh,
+  and ex-USSR-specific scripts).
+
+================================================================================
+3. Genealogy Agent Skills (rfsbraz/genealogy-agent-skills)
+================================================================================
+Source: https://github.com/rfsbraz/genealogy-agent-skills
+Commit: 351f9b4fce78867491481b3abbfd055110e9aaf9
+License: MIT License
+
+MIT License
+
+Copyright (c) 2026 Rodrigo Braz
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+Modifications made for this unified skill:
+- Adapted the evidence-centered data model, mention-vs-person separation,
+  reversible merges, claim status workflow, search outcome taxonomy, separate
+  permission scopes, plain progress card, and 4-method diplomatic handwriting
+  reading protocol into references/evidence-model.md and
+  references/handwriting-reading.md (excluded coordinator, Portugal-specific
+  guides, Pillow packet scripts, and CI/eval harnesses).
+
+================================================================================
+4. Family Tree Design Inspiration Gallery & Interactive Tree/Timeline Patterns
+================================================================================
+- @danmunz — "Family tree design inspiration gallery"
+  https://claude.ai/artifact/RahqtSsT2xMoRWbK4c59yt
+- Tyler Beauchamp (@TylerJBeauchamp) — Interactive 19-generation fan chart,
+  plain-English document viewer with uncertainties-before-transcription, and
+  record-led timeline concepts featured in the gallery.
+
+Credited for UI, proof-encoding, multi-view, dossier, and print presentation
+patterns distilled into references/presentation-and-atlas-ui.md.

@@ -47,12 +47,13 @@ Reference docs and reusable agent skills, distilled from public sources (videos,
 | depth-aware-upscaling | game-dev/optimization | Upscale 720p/1080p fog, reflections, AO, or bloom to 4K with log depth in alpha and a 4-neighbor depth-weighted filter. | [depth-aware-upscaling](https://github.com/rzzo/merlin-stack/blob/master/docs/game-dev/optimization/depth-aware-upscaling.md) |
 | godot-mixed-res-gpu-lod | game-dev/optimization | Godot RenderingDevice mixed-resolution passes, single-pass GPU compute culling into 3 LOD tiers, and 9-slab convex-hull depth impostors. | [godot-mixed-res-gpu-lod](https://github.com/rzzo/merlin-stack/blob/master/docs/game-dev/optimization/godot-mixed-res-gpu-lod.md) |
 | nano-code2video | creative-coding/code2video | Lean, deterministic procedural video from code (Blender, Three.js, moderngl/GLSL, Python 2D/Manim, C++, synced audio): shot tables, shared helpers, one render path, contact-sheet look-dev and QA. | [nano-code2video](https://github.com/rzzo/merlin-stack/blob/master/docs/creative-coding/code2video/nano-code2video.md) |
+| genealogy-research | research/genealogy | Unified GPS genealogy workflow: A–D grading, open archival APIs, 15 brick-wall playbooks, 4-method diplomatic handwriting reading, GEDCOM 5.5.1 validation with 110-year living redaction, and offline HTML atlas builder. | [genealogy-research](https://github.com/rzzo/merlin-stack/blob/master/docs/research/genealogy/genealogy-research.md) |
 
 ## Docs
 
 Each doc in `docs/<category>/<topic>/` covers one source or one closely related set, and links to the originals. [INDEX.md](INDEX.md) lists them all.
 
-Categories: creative-coding (topics: code2video), game-dev (topics: pixel-art, procedural-generation, game-feel, vfx, optimization, 3d-art), graphic-design (topics: illustrator, photoshop, branding, reference), web-design (topics: css-effects, ui-patterns, layout, color, typography, icons, ux-process).
+Categories: creative-coding (topics: code2video), game-dev (topics: pixel-art, procedural-generation, game-feel, vfx, optimization, 3d-art), graphic-design (topics: illustrator, photoshop, branding, reference), research (topics: genealogy), web-design (topics: css-effects, ui-patterns, layout, color, typography, icons, ux-process).
 
 ## Install
 
