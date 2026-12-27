@@ -111,6 +111,7 @@
 | Title | Source | Added |
 |---|---|---|
 | [Creating Beveled Corners with “corner-shape”](docs/web-design/css-effects/bevel-corners.md) | https://www.joshwcomeau.com/css/bevel-corners/ | 2026-12-02 |
+| [Ambient scene motion: subtle living footers, heroes, and quiet surfaces](docs/web-design/css-effects/ambient-scene-motion.md) | [@hussain_mu20778](https://x.com/hussain_mu20778/status/2116410662742360226), [quoted "Footer design"](https://x.com/hussain_mu20778/status/2115291798390350262), [@daman76752](https://x.com/daman76752/status/2137175619108471293), [@colton__tollett](https://x.com/colton__tollett/status/2062519748865241535) | 2026-12-27 |
 
 ## web-design / icons
 
