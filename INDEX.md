@@ -96,7 +96,7 @@
 
 | Title | Source | Added |
 |---|---|---|
-| [Genealogy Research — Unified Agent Skill](docs/research/genealogy/genealogy-research.md) | [ItIsCuthNotCup/genealogy-agent-skills](https://github.com/ItIsCuthNotCup/genealogy-agent-skills) (`45d0ff8`), [wiltodelta/genealogy-research-skill](https://github.com/wiltodelta/genealogy-research-skill) (`7103179`), [rfsbraz/genealogy-agent-skills](https://github.com/rfsbraz/genealogy-agent-skills) (`351f9b4`), [@danmunz gallery](https://claude.ai/artifact/RahqtSsT2xMoRWbK4c59yt) | 2026-12-26 |
+| [Genealogy Research — Unified Agent Skill](docs/research/genealogy/genealogy-research.md) | [ItIsCuthNotCup/genealogy-agent-skills](https://github.com/ItIsCuthNotCup/genealogy-agent-skills) (`45d0ff8`), [wiltodelta/genealogy-research-skill](https://github.com/wiltodelta/genealogy-research-skill) (`7103179`), [rfsbraz/genealogy-agent-skills](https://github.com/rfsbraz/genealogy-agent-skills) (`351f9b4`), [@danmunz gallery](https://claude.ai/artifact/RahqtSsT2xMoRWbK4c59yt), [The Ancestor Hunt: 95 European Digital Archives](https://theancestorhunt.com/blog/95-european-digital-archives-for-free-genealogy-records/) | 2026-12-26 |
 
 ## web-design / color
 

@@ -52,6 +52,7 @@ Load only the reference file needed for the current step:
 | Need | Reference |
 | --- | --- |
 | Open European/UK/IA APIs, 15 brick-wall playbooks, and exact CLI flags | [references/open-archives-and-playbooks.md](references/open-archives-and-playbooks.md) |
+| European national, state, church, and newspaper archives across 29 countries + Pan-European portals | [references/european-digital-archives.md](references/european-digital-archives.md) |
 | Evidence chain, mentions vs. people, claim statuses, search outcomes, permission scopes, progress card | [references/evidence-model.md](references/evidence-model.md) |
 | 4-method diplomatic handwriting reading, uncertainty markers, frame-vs-folio rule | [references/handwriting-reading.md](references/handwriting-reading.md) |
 | GEDCOM 5.5.1 validation, independence groups, rejected-match registry, negative-search checks, media manifests, 110-year privacy | [references/gedcom-and-privacy.md](references/gedcom-and-privacy.md) |
@@ -71,4 +72,4 @@ All scripts use the Python 3 standard library only (zero third-party packages):
 
 ## Attribution & License
 
-Released under **Apache-2.0** (see `LICENSE` and `NOTICE`). Synthesizes public work from Jacob Cuthbertson (`@ItsCuthulhu` / `ItIsCuthNotCup/genealogy-agent-skills`, Apache-2.0), `wiltodelta/genealogy-research-skill` (MIT, including anti-trap rules adapted from Denis Shiryaev's `ex-ussr-kinship-research`, MIT), Rodrigo Braz (`rfsbraz/genealogy-agent-skills`, MIT), and UI/presentation patterns compiled by `@danmunz` and Tyler Beauchamp (`@TylerJBeauchamp`).
+Released under **Apache-2.0** (see `LICENSE` and `NOTICE`). Synthesizes public work from Jacob Cuthbertson (`@ItsCuthulhu` / `ItIsCuthNotCup/genealogy-agent-skills`, Apache-2.0), `wiltodelta/genealogy-research-skill` (MIT, including anti-trap rules adapted from Denis Shiryaev's `ex-ussr-kinship-research`, MIT), Rodrigo Braz (`rfsbraz/genealogy-agent-skills`, MIT), and UI/presentation patterns compiled by `@danmunz` and Tyler Beauchamp (`@TylerJBeauchamp`). The European archives directory (`references/european-digital-archives.md`) is compiled from Kenneth R. Marks / The Ancestor Hunt.

@@ -5,6 +5,7 @@
   - [wiltodelta/genealogy-research-skill](https://github.com/wiltodelta/genealogy-research-skill) (commit `71031799e4f2d1f328909327b9b2cbb97452aa26`, MIT; includes anti-trap verification rules adapted from Denis Shiryaev's [ex-ussr-kinship-research](https://github.com/DenisSergeevitch/ex-ussr-kinship-research), MIT) — wiltodelta & contributors
   - [rfsbraz/genealogy-agent-skills](https://github.com/rfsbraz/genealogy-agent-skills) (commit `351f9b4fce78867491481b3abbfd055110e9aaf9`, MIT) — Rodrigo Braz
   - [Family Tree Design Inspiration Gallery](https://claude.ai/artifact/RahqtSsT2xMoRWbK4c59yt) — `@danmunz` (featuring interactive tree, document viewer, and timeline concepts by Tyler Beauchamp / `@TylerJBeauchamp`)
+  - [95 European Digital Archives for Free Genealogy Records](https://theancestorhunt.com/blog/95-european-digital-archives-for-free-genealogy-records/) — Kenneth R. Marks, The Ancestor Hunt (Dec 26, 2026); directory source for `references/european-digital-archives.md`
 - **Unified skill license:** Apache-2.0 (preserving all upstream Apache-2.0 `NOTICE` and MIT copyright/license notices in `skills/research/genealogy-research/LICENSE` and `NOTICE`)
 - **Date added:** 2026-12-26
 - **Skill:** `skills/research/genealogy-research/SKILL.md`
@@ -23,7 +24,9 @@ All bundled Python utilities use only the Python 3 standard library and exclude 
 | `wiltodelta/genealogy-research-skill` (`7103179`) | GEDCOM 5.5.1 validation, independence-group rule, rejected-match registry, negative-search role-coverage/control-query checks, SHA-256/MD5 media manifests, 110-year living-person redaction, and trimmed standalone stdlib `gedcom_tool.py` + `build_atlas.py`. | `gwar.py`, Russian CA `.pem` certs, `frontier_crawler.py`, `restore_photos.py`, `maintain.sh`, Pillow dependency, and ex-USSR installer/regional scripts. |
 | `@danmunz` gallery + Tyler Beauchamp | 5-level connector proof grammar, downstream dashed-border propagation, build-time truth-downgrade guard, sibling-inclusive fan chart, pedigree generation completeness rulers (`G4 · 8/8`), timeline/map year scrubber (solid vs. dashed moves), monograph dossiers with plain-English document callouts and uncertainties before transcription, Leads tab + Mystery & Contradiction (`old → new → why`) cards, A4 print heirloom layout, and warm paper palettes. | Raw screenshots and video clips (referenced via source link only). |
 
-note: The unified skill uses progressive disclosure — a concise `SKILL.md` routes to five focused files under `references/` and five standalone stdlib CLIs under `scripts/`.
+note: The unified skill uses progressive disclosure — a concise `SKILL.md` routes to six focused files under `references/` and five standalone stdlib CLIs under `scripts/`.
+
+note: `references/european-digital-archives.md` lists 97 direct official archive URLs grouped into Pan-European portals and 29 countries (Austria through the United Kingdom), with a short coverage note and access caveats (registration, membership, paid images) for each. Directory source: Kenneth R. Marks / The Ancestor Hunt.
 
 ## Step-by-Step Workflow
 
