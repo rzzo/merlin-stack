@@ -9,6 +9,8 @@
 | [Papercraft pop-up dioramas in three.js](docs/game-dev/3d-art/papercraft-diorama-threejs.md) | [xikhar/papercraft](https://github.com/xikhar/papercraft) | 2026-12-04 |
 | [Seekable cinematic timelines for browser 3D](docs/game-dev/3d-art/seekable-3d-timelines.md) | [@thelazyluigi](https://x.com/thelazyluigi/status/2134055333589131749), [campfire](https://github.com/LazyLuigi/campfire), [BaroviAstra](https://github.com/LazyLuigi/BaroviAstra), [Rubcraft](https://github.com/LazyLuigi/Rubcraft) | 2026-12-20 |
 | [AI design-brief prompt and reference-repo workflow for browser 3D worlds](docs/game-dev/3d-art/ai-3d-world-brief.md) | [@thelazyluigi](https://x.com/thelazyluigi/status/2132220621794718096), [Rubcraft](https://github.com/LazyLuigi/Rubcraft), [BaroviAstra](https://github.com/LazyLuigi/BaroviAstra) | 2026-12-20 |
+| [NVIDIA SimReady Assets: find, fetch one USD asset, convert for Godot or Three.js](docs/game-dev/3d-art/nvidia-simready-assets.md) | [nvidia/simready-assets](https://huggingface.co/datasets/nvidia/simready-assets) | 2026-12-28 |
+| [3D Model Anything: iPhone LiDAR scan to an editable Three.js room](docs/game-dev/3d-art/3d-model-anything.md) | [wesbos/3d-model-anything](https://github.com/wesbos/3d-model-anything) | 2026-12-28 |
 
 ## game-dev / game-feel
 
