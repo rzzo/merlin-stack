@@ -2,10 +2,10 @@
 name: genealogy-research
 description: >-
   Use when conducting or organizing genealogical research, verifying ancestor
-  identities and relationships, transcribing historical handwriting, validating
-  or exporting GEDCOM 5.5.1 trees, logging negative archival searches, or
-  designing evidence-first family trees and offline HTML atlases.
-license: Apache-2.0
+  identities and relationships, transcribing historical handwriting, searching
+  regional, military, newspaper, and cemetery archives, validating or exporting
+  GEDCOM 5.5.1 trees, logging negative archival searches, or designing
+  evidence-first family trees and offline HTML atlases.
 ---
 
 # Genealogy Research
@@ -70,6 +70,45 @@ All scripts use the Python 3 standard library only (zero third-party packages):
 | `scripts/gedcom_tool.py` | Validate GEDCOM 5.5.1 (`validate`), build/verify SHA-256+MD5 media manifests (`manifest`, `verify-manifest`), export/bundle with 110-year living redaction (`export`, `bundle`), convert Julian/Gregorian dates (`calendar`), and log negative searches (`research-log`) | `python3 scripts/gedcom_tool.py validate family.ged --summary` |
 | `scripts/build_atlas.py` | Build a self-contained offline HTML family atlas with strict CSP/DOM construction and default 110-year living-person redaction | `python3 scripts/build_atlas.py family.ged --out atlas.html --title "Family Atlas"` |
 
+## Bundled Specialist CLIs
+
+Load only the specialist tool and guide needed for the current research step. These 11 standard-library CLIs are pinned to the audited upstream commit; see [provenance](references/upstream-cuth/PROVENANCE.md), [upstream LICENSE](references/upstream-cuth/LICENSE), and [upstream NOTICE](references/upstream-cuth/NOTICE). Run `python3 <script> --help` or `python3 <script> <subcommand> --help` for exact flags; many commands require `--output`. Write outputs to the research workspace, not into the skill folder.
+
+| Script | Purpose | Key subcommands | Guide |
+| --- | --- | --- | --- |
+| `scripts/upstream-cuth/ulster_scots_cli.py` | Search Ulster and Irish wills, deeds, and graves | `proni-wills`, `irish-deeds`, `historic-graves`, `igp-scan` | [Ulster-Scots](references/upstream-cuth/guides/ulster-scots-genealogy.md) |
+| `scripts/upstream-cuth/irish_all32_cli.py` | Research all 32 Irish counties, place hierarchies, and name variants | `historicgraves`, `ia-irish`, `wikidata-irish-places`, `decode-irish-hierarchy`, `expand-irish-names`, `route-all32` | [Ireland](references/upstream-cuth/guides/irish-catholic-and-all-ireland-32-county-genealogy.md) |
+| `scripts/upstream-cuth/military_records_cli.py` | Find military and pension records and reconstruct records lost to archive fires | `nara-search`, `ia-military`, `fire-reconstruction-plan`, `draft-eligibility`, `va-master-and-wwi-ny`, `state-military-archives` | [Military](references/upstream-cuth/guides/military-service-and-pension-forensics.md) |
+| `scripts/upstream-cuth/newspaper_mining_cli.py` | Generate OCR-tolerant newspaper queries and extract obituary clues | `ocr-fuzz-query`, `loc-chronam`, `ia-newspapers`, `open-oni-news`, `extract-obituary-clues` | [Newspapers](references/upstream-cuth/guides/historic-newspaper-ocr-and-obituary-mining.md) |
+| `scripts/upstream-cuth/land_probate_cli.py` | Search city directories and maps, map associates, and plan probate research | `ia-directories`, `sanborn-maps`, `fan-matrix`, `probate-playbook`, `heir-devolution` | [Land and probate](references/upstream-cuth/guides/land-probate-and-fan-club-archaeology.md) |
+| `scripts/upstream-cuth/us_colonial_states_cli.py` | Check US state and colonial record availability and search local archives | `state-vital-and-census`, `nara-colonial-states`, `ia-us-local`, `soundex-and-miracode` | [US states](references/upstream-cuth/guides/colonial-american-and-us-state-records.md) |
+| `scripts/upstream-cuth/commonwealth_cli.py` | Route Canadian, Australian, and New Zealand research and search digitized collections | `commonwealth-route`, `ia-commonwealth`, `uk-gazette-commonwealth`, `wikidata-commonwealth`, `privacy-window` | [Commonwealth](references/upstream-cuth/guides/canadian-australian-nz-commonwealth-genealogy.md) |
+| `scripts/upstream-cuth/migration_corridors_cli.py` | Trace passenger lists, border crossings, and migration routes | `nara-passengers`, `ia-shipping`, `manifest-columns`, `decode-ins-stamp`, `corridor-router` | [Migration](references/upstream-cuth/guides/migration-ship-manifests-and-border-crossings.md) |
+| `scripts/upstream-cuth/family_tree_cli.py` | Build Ahnentafel HTML trees and animated migration maps from JSON; rank weak links | `audit`, `audit-bottlenecks`, `build-html`, `build-migration-map`, `export-gedcom`, `verify-privacy` | [Trees and migration maps](references/upstream-cuth/guides/interactive-family-tree-builder.md) |
+| `scripts/upstream-cuth/photo_heirloom_cli.py` | Date photographs from described physical features, audit heirlooms, and prepare oral-history interviews | `date-photo-format`, `fashion-date-clues`, `bible-provenance-audit`, `interview-kit` | [Photos and oral history](references/upstream-cuth/guides/oral-history-heirloom-and-photo-dating.md) |
+| `scripts/upstream-cuth/cemetery_forensics_cli.py` | Search burial records, calculate dates from headstones, and decode epitaphs | `historicgraves`, `archive-cemetery`, `tombstone-calc`, `decode-epitaph`, `cemetery-escalation` | [Cemeteries](references/upstream-cuth/guides/cemetery-headstone-and-burial-forensics.md) |
+
+Treat specialist search results as leads until the primary record is checked. A successful HTTP response does not prove that results are relevant or complete; run a positive control for zero-hit searches. Some regional archives are documented browser-only portals rather than live APIs.
+
+### Mandatory Final Gate for Specialist Trees and Exports
+
+Any HTML tree, migration map, or GEDCOM output **MUST** pass the stricter living-person name redaction check (`verify-privacy --strict-hide-names`) **and** the canonical GEDCOM privacy and pointer checks before sharing. Apply the same privacy rules to other specialist outputs containing personal data. Keep all intermediate files local.
+
+1. Keep the canonical UTF-8 GEDCOM 5.5.1 file as the source of truth. Validate it with `python3 scripts/gedcom_tool.py validate family.ged --summary` and fix every error. If a specialist GEDCOM export is proposed for sharing, also run the same canonical validation on that exported file; never overwrite the canonical file with it.
+2. Apply the canonical 110-year privacy rule to every person, including people marked restricted and people with unknown birth dates who may be living. The specialist tree builder retains living names by default and uses a different age threshold, so its default redaction is not sufficient.
+3. Before building specialist HTML or GEDCOM, replace each protected person's name, surname, and identifying details in a separate input copy with generic placeholders, and remove that person's events, coordinates, and migration arcs. Scrub references to protected people from other records, notes, titles, and labels. Set `link_to_child_proven` explicitly for every relationship; the specialist builder otherwise defaults omitted values to proven.
+4. Run the following check on each final `.html` or `.ged` file. `--source-tree` must be the **original, unredacted** JSON tree in the specialist `people` format, marking every canonically protected person as `"living": true`. Keep this input and the verification report private.
+
+```bash
+python3 scripts/upstream-cuth/family_tree_cli.py verify-privacy \
+  --exported /path/to/export.html --source-tree /path/to/original-tree.json \
+  --strict-hide-names --output /path/to/private-privacy-check.json
+```
+
+5. Inspect the final file, including embedded JSON, for protected names, aliases, and details. The specialist verifier only compares names when `--source-tree` is supplied, and canonical `validate` reports living-person counts without by itself failing on their presence. If any check fails or any protected data remains, do not share the file; rebuild it or use the canonical `scripts/build_atlas.py` or redacted `scripts/gedcom_tool.py` export/bundle instead. Never use `--include-living` for shared output. Repeat the checks after any change, and share only with the user's explicit approval.
+
 ## Attribution & License
 
 Released under **Apache-2.0** (see `LICENSE` and `NOTICE`). Synthesizes public work from Jacob Cuthbertson (`@ItsCuthulhu` / `ItIsCuthNotCup/genealogy-agent-skills`, Apache-2.0), `wiltodelta/genealogy-research-skill` (MIT, including anti-trap rules adapted from Denis Shiryaev's `ex-ussr-kinship-research`, MIT), Rodrigo Braz (`rfsbraz/genealogy-agent-skills`, MIT), and UI/presentation patterns compiled by `@danmunz` and Tyler Beauchamp (`@TylerJBeauchamp`). The European archives directory (`references/european-digital-archives.md`) is compiled from Kenneth R. Marks / The Ancestor Hunt.
+
+The bundled specialist CLIs and their guides are unmodified copies from Jacob Cuthbertson's repository at commit `651517d`; see [references/upstream-cuth/PROVENANCE.md](references/upstream-cuth/PROVENANCE.md).
