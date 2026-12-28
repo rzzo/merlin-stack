@@ -1,13 +1,7 @@
 ---
-name: genealogy-research
-description: >-
-  Use when conducting or organizing genealogical research, verifying ancestor
-  identities and relationships, transcribing historical handwriting, searching
-  regional, military, newspaper, and cemetery archives, validating or exporting
-  GEDCOM 5.5.1 trees, logging negative archival searches, or designing
-  evidence-first family trees and offline HTML atlases.
+name: "genealogy-research"
+description: "Use when conducting or organizing genealogical research, verifying ancestor identities and relationships, transcribing historical handwriting, searching regional, military, newspaper, and cemetery archives, validating or exporting GEDCOM 5.5.1 trees, logging negative archival searches, or designing evidence-first family trees and offline HTML atlases."
 ---
-
 # Genealogy Research
 
 Evidence-first, Genealogical Proof Standard (GPS) workflow for multi-archive family-history research, diplomatic handwriting reading, GEDCOM 5.5.1 validation and privacy isolation, and proof-forward presentation.
@@ -90,6 +84,18 @@ Load only the specialist tool and guide needed for the current research step. Th
 
 Treat specialist search results as leads until the primary record is checked. A successful HTTP response does not prove that results are relevant or complete; run a positive control for zero-hit searches. Some regional archives are documented browser-only portals rather than live APIs.
 
+## Additional Archive and Document Review Tools
+
+Use these when the existing tools do not cover the task. See the [usage guide](references/upstream-ethical/guide.md) and [provenance](references/upstream-ethical/PROVENANCE.md). State defaults to the private genealogy workspace; `--workspace` overrides it. Put global options before the subcommand.
+
+| Script | Purpose |
+| --- | --- |
+| `scripts/upstream-ethical/loc_mirrors_cli.py` | Harvard AmericanStories newspaper OCR, Sanborn maps on AWS, and Internet Archive copies of Library of Congress material |
+| `scripts/upstream-ethical/govinfo_nypl_cli.py` | GovInfo federal publications and NYPL Digital Collections searches |
+| `scripts/upstream-ethical/blind_transcription.py` | Prepare a metadata-free image for an independent second transcription and compare the two readings |
+| `scripts/upstream-ethical/handwriting_queue.py` | Queue uncertain handwriting with neutral word and line crops for visual review |
+| `scripts/upstream-ethical/scan_cleanup.py` | Create separate cleanup or OCR derivatives; transcribe from the original or neutral crops |
+
 ### Mandatory Final Gate for Specialist Trees and Exports
 
 Any HTML tree, migration map, or GEDCOM output **MUST** pass the stricter living-person name redaction check (`verify-privacy --strict-hide-names`) **and** the canonical GEDCOM privacy and pointer checks before sharing. Apply the same privacy rules to other specialist outputs containing personal data. Keep all intermediate files local.
@@ -112,3 +118,5 @@ python3 scripts/upstream-cuth/family_tree_cli.py verify-privacy \
 Released under **Apache-2.0** (see `LICENSE` and `NOTICE`). Synthesizes public work from Jacob Cuthbertson (`@ItsCuthulhu` / `ItIsCuthNotCup/genealogy-agent-skills`, Apache-2.0), `wiltodelta/genealogy-research-skill` (MIT, including anti-trap rules adapted from Denis Shiryaev's `ex-ussr-kinship-research`, MIT), Rodrigo Braz (`rfsbraz/genealogy-agent-skills`, MIT), and UI/presentation patterns compiled by `@danmunz` and Tyler Beauchamp (`@TylerJBeauchamp`). The European archives directory (`references/european-digital-archives.md`) is compiled from Kenneth R. Marks / The Ancestor Hunt.
 
 The bundled specialist CLIs and their guides are unmodified copies from Jacob Cuthbertson's repository at commit `651517d`; see [references/upstream-cuth/PROVENANCE.md](references/upstream-cuth/PROVENANCE.md).
+
+Additional archive and document review tools are adapted from `starl3xx/ethical-genealogy-agent-kit` (MIT, commit `30c3b2107a5716f774829b099ccde2a21cf7419a`); see [provenance](references/upstream-ethical/PROVENANCE.md) and [third-party notices](THIRD_PARTY_NOTICES).
