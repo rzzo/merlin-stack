@@ -93,8 +93,9 @@ Pick one motif that fits the brand. Works for footers, heroes, empty states, sec
 }
 
 /* 4. Animated base band; text lives above it */
-.scene__art--base { top: auto; height: 45%; }
-.scene__content--top { padding-bottom: 45%; }
+.scene { --base: clamp(8rem, 18vw, 16rem); } /* one height for both: a % padding follows the width */
+.scene__art--base { top: auto; height: var(--base); }
+.scene__content--top { padding-bottom: var(--base); }
 ```
 
 For pattern 2, give the text block its own flat background (solid color or a scrim gradient) rather than relying on the art being quiet there.
@@ -102,6 +103,10 @@ For pattern 2, give the text block its own flat background (solid color or a scr
 ### 4. GPU-composited motion only
 
 Animate `transform` and `opacity`. Do not animate `top`, `left`, `width`, `height`, or `filter: blur()`.
+
+**Measure the cost.** `transform` and `opacity` are cheap per layer, not free: a full-page scene can hold a quarter of a fast laptop core for as long as the page is open. Check the browser's task manager with the scene moving and still. If moving costs more than a few percent on a page people leave open, cut layers, shrink the moving area, or shorten the idle rest.
+
+note: one full-page scene measured about 26% of one core on an M4 Max in Chromium while moving, and 2 to 3% while resting.
 
 ### 5. Non-syncing durations and negative delays
 
@@ -112,6 +117,7 @@ Use different prime-ish durations (`7s`, `11s`, `13s`, `19s`, `23s`) and negativ
 .boat   { animation: drift 19s ease-in-out infinite alternate; animation-delay: -11s; }
 .leaves { animation: sway  11s ease-in-out infinite alternate; animation-delay: -3s;
           transform-box: fill-box; transform-origin: 50% 100%; }
+.traveler { animation: cross 90s linear infinite; animation-delay: -40s; }
 .glint  { animation: pulse 7s  ease-in-out infinite alternate; animation-delay: -2s; }
 .accent { animation: sway  13s ease-in-out infinite alternate; animation-delay: -7s;
           transform-box: fill-box; transform-origin: 50% 0%; } /* hanging lantern */
@@ -119,11 +125,13 @@ Use different prime-ish durations (`7s`, `11s`, `13s`, `19s`, `23s`) and negativ
 @keyframes drift { from { transform: translate3d(-3px, 0, 0); } to { transform: translate3d(3px, -1px, 0); } }
 @keyframes sway  { from { transform: rotate(-1.5deg); }        to { transform: rotate(1.5deg); } }
 @keyframes pulse { from { opacity: 0.55; }                    to { opacity: 0.9; } }
+@keyframes cross { from { opacity: 0; transform: translateX(0); } 5%, 95% { opacity: 1; } to { opacity: 0; transform: translateX(var(--span, 800px)); } }
 ```
 
 ### 6. Small-amplitude budget
 
-- Drift: 1-4 px. Sway: 1-3°. Opacity pulse: about 0.55 to 0.9.
+- In place: drift 1-4 px, sway 1-3°, opacity pulse about 0.55 to 0.9.
+- Travelers (the source's sailboat, @daman76752's birds and clouds) may cross the whole scene if they are small, one or two at a time, clear of text, slow (a minute or more for a boat, several for clouds), and fade in and out at the ends.
 - If the motion is noticeable at a glance while reading, reduce it.
 
 ### 7. Gentle pointer parallax
@@ -158,7 +166,50 @@ if (scene && fine.matches && !reduce.matches) {
 
 note: the `translate` property is used so parallax does not overwrite the `transform` used by the keyframe loops. Offsets stay within a few pixels and grow with layer depth.
 
-### 8. Reduced motion (mandatory)
+### 8. Pause control and resting (mandatory)
+
+Motion that starts by itself, lasts over 5 seconds and shares the page with other content needs a way to pause it ([WCAG 2.2.2](https://www.w3.org/WAI/WCAG22/Understanding/pause-stop-hide.html), Level A). `prefers-reduced-motion` does not replace it. Remember the choice, and use the same switch to rest the scene while it is off-screen and after two minutes without input.
+
+```html
+<button type="button" data-pause aria-pressed="false">Pause motion</button>
+```
+
+```js
+const scene = document.querySelector(".scene");
+const button = scene.querySelector("[data-pause]");
+let paused = localStorage.getItem("scene-paused") === "1";
+let onScreen = true, idle = false, timer;
+const update = () => {
+  scene.toggleAttribute("data-still", paused || idle || !onScreen);
+  button.setAttribute("aria-pressed", String(paused));
+};
+button.addEventListener("click", () => {
+  paused = !paused;
+  localStorage.setItem("scene-paused", paused ? "1" : "0");
+  update();
+});
+new IntersectionObserver(([entry]) => { onScreen = entry.isIntersecting; update(); }).observe(scene);
+const wake = () => {
+  clearTimeout(timer);
+  timer = setTimeout(() => { idle = true; update(); }, 120_000);
+  if (idle) { idle = false; update(); }
+};
+for (const type of ["pointermove", "pointerdown", "keydown", "scroll"]) addEventListener(type, wake, { passive: true });
+wake();
+update();
+```
+
+```css
+.scene[data-still] .scene__art, .scene[data-still] .scene__art * { animation-play-state: paused !important; }
+.scene[data-still] .layer { translate: none; }
+/* The button needs JavaScript, so without it nothing moves. */
+@media (scripting: none) {
+  [data-pause] { display: none; }
+  .scene__art, .scene__art * { animation: none !important; }
+}
+```
+
+### 9. Reduced motion (mandatory)
 
 ```css
 @media (prefers-reduced-motion: reduce) {
@@ -177,7 +228,9 @@ The composed static scene stays visible.
 - Decorative layers: `aria-hidden="true"` and `pointer-events: none`, so they never block links or reach screen readers.
 - Clip the scene with `overflow: hidden` (and `contain: paint`) so drifting layers do not cause horizontal scroll.
 - Reserve the scene's height so nothing shifts when art loads.
-- Pause loops when the scene is off-screen (IntersectionObserver toggling `animation-play-state`).
+- Reduced motion alone does not meet WCAG 2.2.2. The scene also needs a pause control (section 8).
+- `padding-bottom` in % is a share of the container's width, not its height. Give the base band and the text above it one shared length.
+- `content-visibility: auto` does not reliably pause an off-screen scene. Use the IntersectionObserver in section 8.
 - SVG rotation needs `transform-box: fill-box` or it pivots around the SVG origin.
 - Parallax only on fine pointers; touch devices get the plain loop or the still scene.
 - Scroll-reveal footers (overlay lifting away) are a separate pattern; keep the revealed footer links reachable by keyboard.
