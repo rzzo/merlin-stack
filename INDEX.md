@@ -114,6 +114,7 @@
 |---|---|---|
 | [Creating Beveled Corners with “corner-shape”](docs/web-design/css-effects/bevel-corners.md) | https://www.joshwcomeau.com/css/bevel-corners/ | 2026-12-02 |
 | [Ambient scene motion: subtle living footers, heroes, and quiet surfaces](docs/web-design/css-effects/ambient-scene-motion.md) | [@hussain_mu20778](https://x.com/hussain_mu20778/status/2116410662742360226), [quoted "Footer design"](https://x.com/hussain_mu20778/status/2115291798390350262), [@daman76752](https://x.com/daman76752/status/2137175619108471293), [@colton__tollett](https://x.com/colton__tollett/status/2062519748865241535) | 2026-12-27 |
+| [Isometric gradient "streams" hero illustration in Figma](docs/web-design/css-effects/figma-isometric-hero-streams.md) | [@marcelkargul](https://x.com/marcelkargul/status/2116933228481433739) | 2027-01-02 |
 
 ## web-design / icons
 
@@ -143,6 +144,7 @@
 | [Button size and shadow](docs/web-design/ui-patterns/ui-button-design.md) | [@konstantinzhuck](https://www.instagram.com/twineuidesign/p/B5d6i_sgP_L/), [@konstantinzhuck](https://www.instagram.com/uxbrainy/p/BzvdO9tA7lm/) (complete shadow set; a partial copy is at [BylDzerAz1a](https://www.instagram.com/hellotegra/p/BylDzerAz1a/)) | 2026-12-04 |
 | [Soft UI (neumorphic) shadows](docs/web-design/ui-patterns/soft-ui-shadows.md) | [@alexunderhess.design](https://www.instagram.com/uibucket/p/B4uXgLoABAh/) (posted by [@uibucket](https://www.instagram.com/uibucket/)) | 2026-12-04 |
 | [Date craft: date and time input that understands people](docs/web-design/ui-patterns/date-craft.md) | [itsbatu.com/skills/date-craft](https://www.itsbatu.com/skills/date-craft/), [batuhankarasakal/Skills](https://github.com/batuhankarasakal/Skills/tree/main/skills/date-craft) | 2026-12-20 |
+| [Layered-depth buttons and toggle](docs/web-design/ui-patterns/layered-depth-controls.md) | [@marcelkargul](https://x.com/marcelkargul/status/2121595791491887512), [secondary](https://x.com/marcelkargul/status/2116131638916854067), [depth](https://x.com/marcelkargul/status/2122385103636861393), [toggle](https://x.com/marcelkargul/status/2137953662848647338) | 2027-01-02 |
 
 ## web-design / ux-process
 
@@ -150,6 +152,9 @@
 |---|---|---|
 | [Starting a UX project: questions, personas, and a design sprint](docs/web-design/ux-process/ux-project-kickoff.md) | [@uxgoodies](https://www.instagram.com/uxgoodies/p/BxSCPkbhTau/), [@bazen.agency](https://www.instagram.com/bazen.agency/p/BynAh5giTK8/) × [@ui_gradient](https://www.instagram.com/ui_gradient/) (Lene Nielsen method), [@_ayushjangra_](https://www.instagram.com/hellotegra/p/BzQZ5CJAgUT/) | 2026-12-04 |
 | [Taste Skill 2.6: frontend art direction, style selector, browser check, and plain-language copy](docs/web-design/ux-process/taste-skill-2-6.md) | [Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill), [X post](https://x.com/LexnLin/status/2133691072274391499) | 2026-12-18 |
+| [@marcelkargul: UI design techniques overview](docs/web-design/ux-process/marcelkargul-overview.md) | [@marcelkargul](https://x.com/marcelkargul) | 2027-01-02 |
+| [Layered design tokens: Foundations, Theme, Tokens, Layers](docs/web-design/ux-process/layered-design-tokens.md) | [@marcelkargul](https://x.com/marcelkargul/status/2119067779038851202) | 2027-01-02 |
+| [AI agents for product design in Figma: tokens, one rule file, named blocks, audits](docs/web-design/ux-process/agent-figma-design-system.md) | [@marcelkargul, X Article](https://x.com/marcelkargul/status/2122430710053019994) | 2027-01-02 |
 
 ## Indexed only (showcase, no doc)
 
