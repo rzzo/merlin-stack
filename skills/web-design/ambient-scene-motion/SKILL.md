@@ -1,6 +1,6 @@
 ---
 name: ambient-scene-motion
-description: Use when adding subtle living-scene ambient animation to a footer, hero, empty state, section divider, or card for any brand, with layered SVG/CSS scenery, non-syncing micro-motion, gentle pointer parallax, legible text zones, and a reduced-motion fallback.
+description: Use when adding subtle living-scene ambient animation to a footer, hero, empty state, section divider, or card for any brand, with layered SVG/CSS scenery, non-syncing micro-motion, gentle pointer parallax, legible text zones, a pause control, and a reduced-motion fallback.
 ---
 
 # Ambient scene motion
@@ -63,8 +63,9 @@ Apply the same motif logic to heroes, empty states, section dividers, and cards,
 }
 
 /* 4. Animated base band below the text */
-.scene__art--base { top: auto; height: 45%; }
-.scene__content--top { padding-bottom: 45%; }
+.scene { --base: clamp(8rem, 18vw, 16rem); } /* one height for both: a % padding follows the width */
+.scene__art--base { top: auto; height: var(--base); }
+.scene__content--top { padding-bottom: var(--base); }
 ```
 
 For pattern 2, give text its own flat background or scrim instead of trusting the art to stay quiet behind it.
@@ -73,15 +74,18 @@ For pattern 2, give text its own flat background or scrim instead of trusting th
 
 **GPU-composited only.** Animate `transform` and `opacity`. Never animate `top`, `left`, `width`, `height`, or `filter: blur()`.
 
+**Measure the cost.** `transform` and `opacity` are cheap per layer, not free: a full-page scene can hold a quarter of a fast laptop core for as long as the page is open. Check the browser's task manager with the scene moving and still. If moving costs more than a few percent on a page people leave open, cut layers, shrink the moving area, or shorten the idle rest.
+
 **Non-syncing timing.** Give each layer a different duration from `7s`, `11s`, `13s`, `19s`, `23s`, plus a negative `animation-delay`, so layers start mid-cycle and never line up.
 
-**Small amplitudes.** Drift 1-4 px, sway 1-3°, opacity pulse about 0.55 to 0.9.
+**Small amplitudes.** In place: drift 1-4 px, sway 1-3°, opacity pulse about 0.55 to 0.9. Travelers (a boat, birds, a cloud) may cross the whole scene if they are small, one or two at a time, clear of text, slow (a minute or more for a boat, several for clouds), and fade in and out at the ends.
 
 ```css
 .cloud  { animation: drift 23s ease-in-out infinite alternate; animation-delay: -5s; }
 .boat   { animation: drift 19s ease-in-out infinite alternate; animation-delay: -11s; }
 .leaves { animation: sway  11s ease-in-out infinite alternate; animation-delay: -3s;
           transform-box: fill-box; transform-origin: 50% 100%; }
+.traveler { animation: cross 90s linear infinite; animation-delay: -40s; }
 .glint  { animation: pulse 7s  ease-in-out infinite alternate; animation-delay: -2s; }
 .accent { animation: sway  13s ease-in-out infinite alternate; animation-delay: -7s;
           transform-box: fill-box; transform-origin: 50% 0%; } /* hanging accent */
@@ -89,6 +93,7 @@ For pattern 2, give text its own flat background or scrim instead of trusting th
 @keyframes drift { from { transform: translate3d(-3px, 0, 0); } to { transform: translate3d(3px, -1px, 0); } }
 @keyframes sway  { from { transform: rotate(-1.5deg); }        to { transform: rotate(1.5deg); } }
 @keyframes pulse { from { opacity: 0.55; }                    to { opacity: 0.9; } }
+@keyframes cross { from { opacity: 0; transform: translateX(0); } 5%, 95% { opacity: 1; } to { opacity: 0; transform: translateX(var(--span, 800px)); } }
 ```
 
 **Gentle pointer parallax.** Normalize the pointer to `--px`, `--py` in -1..1, clamp, offset by a few pixels scaled by depth, ease smoothly, and enable only for fine hover pointers. Use the `translate` property so parallax does not overwrite keyframe `transform`.
@@ -121,6 +126,47 @@ if (scene && fine.matches && !reduce.matches) {
 }
 ```
 
+**Pause control (mandatory).** Motion that starts by itself, lasts over 5 seconds and shares the page with other content needs a way to pause it ([WCAG 2.2.2](https://www.w3.org/WAI/WCAG22/Understanding/pause-stop-hide.html), Level A). `prefers-reduced-motion` does not replace it. Remember the choice, and use the same switch to rest the scene while it is off-screen and after two minutes without input.
+
+```html
+<button type="button" data-pause aria-pressed="false">Pause motion</button>
+```
+
+```js
+const scene = document.querySelector(".scene");
+const button = scene.querySelector("[data-pause]");
+let paused = localStorage.getItem("scene-paused") === "1";
+let onScreen = true, idle = false, timer;
+const update = () => {
+  scene.toggleAttribute("data-still", paused || idle || !onScreen);
+  button.setAttribute("aria-pressed", String(paused));
+};
+button.addEventListener("click", () => {
+  paused = !paused;
+  localStorage.setItem("scene-paused", paused ? "1" : "0");
+  update();
+});
+new IntersectionObserver(([entry]) => { onScreen = entry.isIntersecting; update(); }).observe(scene);
+const wake = () => {
+  clearTimeout(timer);
+  timer = setTimeout(() => { idle = true; update(); }, 120_000);
+  if (idle) { idle = false; update(); }
+};
+for (const type of ["pointermove", "pointerdown", "keydown", "scroll"]) addEventListener(type, wake, { passive: true });
+wake();
+update();
+```
+
+```css
+.scene[data-still] .scene__art, .scene[data-still] .scene__art * { animation-play-state: paused !important; }
+.scene[data-still] .layer { translate: none; }
+/* The button needs JavaScript, so without it nothing moves. */
+@media (scripting: none) {
+  [data-pause] { display: none; }
+  .scene__art, .scene__art * { animation: none !important; }
+}
+```
+
 **Reduced motion (mandatory).** Stop loops and reset parallax, keep the composed static scene.
 
 ```css
@@ -136,11 +182,13 @@ if (scene && fine.matches && !reduce.matches) {
 - [ ] Motion stays out of the text, form, and link zones (one of the four legibility patterns).
 - [ ] Decorative layers have `aria-hidden="true"` and `pointer-events: none`.
 - [ ] Scene is clipped (`overflow: hidden`, `contain: paint`); no horizontal scroll.
-- [ ] Scene height is reserved; no layout shift when art loads.
+- [ ] Scene height is reserved, and the text's bottom padding uses the same length as the base band, never a %; no layout shift when art loads.
 - [ ] Only `transform`, `translate`, and `opacity` animate.
 - [ ] Durations differ and delays are negative; no visible shared loop.
-- [ ] Amplitudes within budget; motion is not noticeable while reading.
+- [ ] Amplitudes within budget, travelers slow and faded at both ends; motion is not noticeable while reading.
 - [ ] Parallax runs only under `(hover: hover) and (pointer: fine)`.
 - [ ] `prefers-reduced-motion: reduce` leaves a clean static scene.
-- [ ] Loops pause while off-screen.
+- [ ] A visible, keyboard-reachable pause control stops everything and is remembered.
+- [ ] Loops pause while off-screen and after two minutes without input.
+- [ ] Processor use measured with the scene moving and still.
 - [ ] SVG rotations set `transform-box: fill-box` and a sensible `transform-origin`.
